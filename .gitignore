@@ -1,0 +1,34 @@
+# Aegis — runtime data & local state. None of this belongs in version control.
+
+# Match data (tens of GB per long match: botstate JSONL + replays)
+matches/
+replays/
+
+# Per-iteration scratch + run logs
+logs/
+
+# Python venvs (recreate from requirements)
+.venv/
+.venv-*/
+__pycache__/
+*.pyc
+
+# Vendored / built tool artifacts (rebuild via harness/install_manta.sh)
+tools/dem-parser/dem-parser
+tools/manta-vendored/
+tools/go-dota2/
+tools/.gomodcache/
+tools/gametracking/
+tools/lua-test/build/
+tools/lua-test/lua_modules/
+tools/lua-test/src/
+tools/lua-test/dota2-combo-bots/
+tools/vconsole/CS2RemoteConsole/
+tools/vconsole/VConsoleLib.python/
+
+# The bot-script fork lives in its own repo (see README); not vendored here
+repo/
+
+# Steam symlink + OS cruft
+dota-link
+.DS_Store
